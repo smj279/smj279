@@ -1,7 +1,7 @@
 ![MasterHead](https://i.pinimg.com/originals/90/70/32/9070324cdfc07c68d60eed0c39e77573.gif)
 <h1 align="center">Hi 👋, I'm Sumit Majumder</h1>
 <h3 align="center">A passionate Full-stack developer from Bangladesh</h3>
-<img align="right" alt="Coding" width="400" src="https://camo.githubusercontent.com/3492228fd9a698d24cbe02d7e013abc0fe70eebeda013e47dab443f61efe5013/68747470733a2f2f7777772e77696e677374656368736f6c7574696f6e732e636f6d2f77702d636f6e74656e742f75706c6f6164732f323032322f30332f66756c6c2d737461636b2d646576656c6f706d656e742e676966">
+
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=smj279&label=Profile%20views&color=0e75b6&style=flat" alt="smj279" /> </p>
 
